@@ -2,6 +2,10 @@
 
 Basically this is the package for making CS2 killfeed. It contains demo parser script and After Effects template + script.
 
+**Update: 24 December 2026**
+
+The repository is now archived and no longer maintained in favour of [the website generator](https://killfeed.chetdejong.com/) and other upcoming tools.
+
 **Update: 7 january 2025** 
 > You can also now generate killfeed without After Effects at https://killfeed.chetdejong.com/
 > 
